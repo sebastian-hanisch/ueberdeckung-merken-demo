@@ -1,7 +1,6 @@
 # Zählen mit Gedächtnis: wann sich Merken lohnt – Streamlit-Demo
 
-<!-- TODO nach dem Deploy: direkt hierher den Live-Link setzen (Leerzeile davor und danach):
-**[→ Demo live ausprobieren](https://sebastianhanisch-ueberdeckung-merken-demo.streamlit.app/)** -->
+**[→ Demo live ausprobieren](https://sebastianhanisch-ueberdeckung-merken-demo.streamlit.app/)**
 
 Konzept-Demo der Reihe „Exakte Überdeckung und Dancing Links“ für die Website „Sebastian Hanisch – Operations Research und Machine Learning“. Der Einstieg in die Reihe ist [algorithmus-x-demo](https://github.com/sebastian-hanisch/algorithmus-x-demo). Die Demo davor, [ueberdeckung-modellieren-demo](https://github.com/sebastian-hanisch/ueberdeckung-modellieren-demo), ändert das Modell, die Suche bleibt ohne Gedächtnis: **Jeder Teilbaum wird neu durchsucht**, auch wenn eine andere Teilauswahl dieselben Dinge belegt. Genau das behebt hier ein Merkspeicher. Als Kontrast dient [verstuemmeltes-brett-demo](https://github.com/sebastian-hanisch/verstuemmeltes-brett-demo).
 
