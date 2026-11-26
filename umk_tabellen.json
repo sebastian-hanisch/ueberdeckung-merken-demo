@@ -1,0 +1,901 @@
+{
+ "seeds": [
+  100,
+  101,
+  102,
+  103,
+  104,
+  105,
+  106,
+  107,
+  108,
+  109,
+  110,
+  111,
+  112,
+  113,
+  114,
+  115,
+  116,
+  117,
+  118,
+  119
+ ],
+ "limit": 200000,
+ "numbering": {
+  "dom66:smallest": {
+   "natural": 255,
+   "values": [
+    423,
+    404,
+    368,
+    780,
+    1024,
+    1104,
+    529,
+    723,
+    772,
+    984,
+    721,
+    718,
+    856,
+    1069,
+    651,
+    831,
+    905,
+    881,
+    1484,
+    1097
+   ],
+   "stats": {
+    "min": 368,
+    "median": 805.5,
+    "max": 1484,
+    "aborts": 0,
+    "runs": 20,
+    "limit": 200000
+   }
+  },
+  "dom66:first": {
+   "natural": 266,
+   "values": [
+    16299,
+    50162,
+    24967,
+    29255,
+    67353,
+    22902,
+    23912,
+    42716,
+    84431,
+    41478,
+    34776,
+    17374,
+    167627,
+    68495,
+    66680,
+    41088,
+    51544,
+    61895,
+    34947,
+    24214
+   ],
+   "stats": {
+    "min": 16299,
+    "median": 41283.0,
+    "max": 167627,
+    "aborts": 0,
+    "runs": 20,
+    "limit": 200000
+   }
+  },
+  "dom88:smallest": {
+   "natural": 1627,
+   "values": [
+    11730,
+    20115,
+    16628,
+    37120,
+    26842,
+    30737,
+    19844,
+    17517,
+    11724,
+    30325,
+    12882,
+    20653,
+    26976,
+    42077,
+    24572,
+    45436,
+    35212,
+    48723,
+    18130,
+    48017
+   ],
+   "stats": {
+    "min": 11724,
+    "median": 25707.0,
+    "max": 48723,
+    "aborts": 0,
+    "runs": 20,
+    "limit": 200000
+   }
+  },
+  "dom88:first": {
+   "natural": 1693,
+   "values": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "stats": {
+    "min": null,
+    "median": null,
+    "max": null,
+    "aborts": 20,
+    "runs": 20,
+    "limit": 200000
+   }
+  }
+ },
+ "runs": {
+  "lad24:smallest": {
+   "items": 8,
+   "primary": 8,
+   "options": 10,
+   "solutions": 5,
+   "variants": {
+    "none": [
+     15,
+     0,
+     0,
+     0
+    ],
+    "dead": [
+     15,
+     0,
+     0,
+     0
+    ],
+    "alive": [
+     10,
+     7,
+     0,
+     2
+    ],
+    "all": [
+     10,
+     7,
+     0,
+     2
+    ]
+   },
+   "zdd": 10,
+   "merges": 0,
+   "shared": 2,
+   "ordered": true,
+   "list_entries": 20
+  },
+  "dom66:smallest": {
+   "items": 36,
+   "primary": 36,
+   "options": 60,
+   "solutions": 6728,
+   "variants": {
+    "none": [
+     25694,
+     0,
+     0,
+     0
+    ],
+    "dead": [
+     25694,
+     0,
+     0,
+     0
+    ],
+    "alive": [
+     363,
+     255,
+     0,
+     98
+    ],
+    "all": [
+     363,
+     255,
+     0,
+     98
+    ]
+   },
+   "zdd": 363,
+   "merges": 0,
+   "shared": 48,
+   "ordered": false,
+   "list_entries": 121104
+  },
+  "dom88:smallest": {
+   "items": 64,
+   "primary": 64,
+   "options": 112,
+   "solutions": 12988816,
+   "variants": {
+    "none": [
+     50102175,
+     0,
+     0,
+     0
+    ],
+    "dead": [
+     50102175,
+     0,
+     0,
+     0
+    ],
+    "alive": [
+     2316,
+     1627,
+     0,
+     669
+    ],
+    "all": [
+     2316,
+     1627,
+     0,
+     669
+    ]
+   },
+   "zdd": 2316,
+   "merges": 0,
+   "shared": 306,
+   "ordered": false,
+   "list_entries": 415642112
+  },
+  "dom1010:smallest": {
+   "items": 100,
+   "primary": 100,
+   "options": 180,
+   "solutions": 258584046368,
+   "variants": {
+    "none": [
+     1005194955790,
+     0,
+     0,
+     0
+    ],
+    "dead": [
+     1005161377927,
+     11,
+     11,
+     7831653
+    ],
+    "alive": [
+     13561,
+     9528,
+     0,
+     3988
+    ],
+    "all": [
+     13561,
+     9539,
+     11,
+     3988
+    ]
+   },
+   "zdd": 13550,
+   "merges": 0,
+   "shared": 1692,
+   "ordered": false,
+   "list_entries": 12929202318400
+  },
+  "dom1212:smallest": {
+   "items": 144,
+   "primary": 144,
+   "options": 264,
+   "solutions": 53060477521960000,
+   "variants": {
+    "none": [
+     207412456463541627,
+     0,
+     0,
+     0
+    ],
+    "dead": [
+     207395388764731159,
+     184,
+     184,
+     2811956108395
+    ],
+    "alive": [
+     74083,
+     51895,
+     0,
+     21910
+    ],
+    "all": [
+     74048,
+     52079,
+     184,
+     21917
+    ]
+   },
+   "zdd": 73857,
+   "merges": 0,
+   "shared": 8808,
+   "ordered": false,
+   "list_entries": 3820354381581120000
+  },
+  "latin5:smallest": {
+   "items": 75,
+   "primary": 75,
+   "options": 125,
+   "solutions": 161280,
+   "variants": {
+    "none": [
+     1701925,
+     0,
+     0,
+     0
+    ],
+    "dead": [
+     1701925,
+     0,
+     0,
+     0
+    ],
+    "alive": [
+     104080,
+     72941,
+     0,
+     31125
+    ],
+    "all": [
+     104080,
+     72941,
+     0,
+     31125
+    ]
+   },
+   "zdd": 104080,
+   "merges": 0,
+   "shared": 17775,
+   "ordered": false,
+   "list_entries": 4032000
+  },
+  "k18:smallest": {
+   "items": 18,
+   "primary": 18,
+   "options": 153,
+   "solutions": 34459425,
+   "variants": {
+    "none": [
+     83070857,
+     0,
+     0,
+     0
+    ],
+    "dead": [
+     83070857,
+     0,
+     0,
+     0
+    ],
+    "alive": [
+     30510,
+     4180,
+     0,
+     26286
+    ],
+    "all": [
+     30510,
+     4180,
+     0,
+     26286
+    ]
+   },
+   "zdd": 30510,
+   "merges": 0,
+   "shared": 4162,
+   "ordered": true,
+   "list_entries": 310134825
+  },
+  "mut66:smallest": {
+   "items": 34,
+   "primary": 34,
+   "options": 56,
+   "solutions": 0,
+   "variants": {
+    "none": [
+     944,
+     0,
+     0,
+     0
+    ],
+    "dead": [
+     169,
+     143,
+     143,
+     27
+    ],
+    "alive": [
+     944,
+     0,
+     0,
+     0
+    ],
+    "all": [
+     169,
+     143,
+     143,
+     27
+    ]
+   },
+   "zdd": 0,
+   "merges": 0,
+   "shared": 0,
+   "ordered": true,
+   "list_entries": 0
+  },
+  "p320:smallest": {
+   "items": 72,
+   "primary": 72,
+   "options": 1182,
+   "solutions": 2,
+   "variants": {
+    "none": [
+     21802,
+     0,
+     0,
+     0
+    ],
+    "dead": [
+     18711,
+     17974,
+     17974,
+     714
+    ],
+    "alive": [
+     21802,
+     22,
+     0,
+     0
+    ],
+    "all": [
+     18711,
+     17996,
+     17974,
+     714
+    ]
+   },
+   "zdd": 23,
+   "merges": 0,
+   "shared": 0,
+   "ordered": false,
+   "list_entries": 24
+  },
+  "p415:smallest": {
+   "items": 72,
+   "primary": 72,
+   "options": 1618,
+   "solutions": 368,
+   "variants": {
+    "none": [
+     380445,
+     0,
+     0,
+     0
+    ],
+    "dead": [
+     279891,
+     261365,
+     261365,
+     16013
+    ],
+    "alive": [
+     358938,
+     1255,
+     0,
+     170
+    ],
+    "all": [
+     277506,
+     262620,
+     261365,
+     14776
+    ]
+   },
+   "zdd": 1535,
+   "merges": 0,
+   "shared": 118,
+   "ordered": false,
+   "list_entries": 4416
+  },
+  "p512:smallest": {
+   "items": 72,
+   "primary": 72,
+   "options": 1846,
+   "solutions": 1010,
+   "variants": {
+    "none": [
+     871975,
+     0,
+     0,
+     0
+    ],
+    "dead": [
+     604685,
+     557071,
+     557071,
+     40565
+    ],
+    "alive": [
+     819036,
+     3981,
+     0,
+     552
+    ],
+    "all": [
+     598686,
+     561052,
+     557071,
+     37328
+    ]
+   },
+   "zdd": 4839,
+   "merges": 0,
+   "shared": 393,
+   "ordered": false,
+   "list_entries": 12120
+  },
+  "p610:smallest": {
+   "items": 72,
+   "primary": 72,
+   "options": 1960,
+   "solutions": 2339,
+   "variants": {
+    "none": [
+     1625066,
+     0,
+     0,
+     0
+    ],
+    "dead": [
+     1233620,
+     1135358,
+     1135358,
+     81758
+    ],
+    "alive": [
+     1563496,
+     9935,
+     0,
+     1441
+    ],
+    "all": [
+     1223129,
+     1145293,
+     1135358,
+     77163
+    ]
+   },
+   "zdd": 12049,
+   "merges": 0,
+   "shared": 895,
+   "ordered": false,
+   "list_entries": 28068
+  },
+  "q8:smallest": {
+   "items": 46,
+   "primary": 16,
+   "options": 64,
+   "solutions": 92,
+   "variants": {
+    "none": [
+     1198,
+     0,
+     0,
+     0
+    ],
+    "dead": [
+     1196,
+     645,
+     645,
+     7
+    ],
+    "alive": [
+     1198,
+     453,
+     0,
+     0
+    ],
+    "all": [
+     1196,
+     1098,
+     645,
+     7
+    ]
+   },
+   "zdd": 467,
+   "merges": 77,
+   "shared": 23,
+   "ordered": false,
+   "list_entries": 736
+  },
+  "q10:smallest": {
+   "items": 58,
+   "primary": 20,
+   "options": 100,
+   "solutions": 724,
+   "variants": {
+    "none": [
+     16447,
+     0,
+     0,
+     0
+    ],
+    "dead": [
+     16417,
+     11366,
+     11366,
+     38
+    ],
+    "alive": [
+     16382,
+     4226,
+     0,
+     56
+    ],
+    "all": [
+     16352,
+     15592,
+     11366,
+     94
+    ]
+   },
+   "zdd": 4035,
+   "merges": 913,
+   "shared": 215,
+   "ordered": false,
+   "list_entries": 7240
+  },
+  "q12:smallest": {
+   "items": 70,
+   "primary": 24,
+   "options": 144,
+   "solutions": 14200,
+   "variants": {
+    "none": [
+     327812,
+     0,
+     0,
+     0
+    ],
+    "dead": [
+     326860,
+     224708,
+     224708,
+     687
+    ],
+    "alive": [
+     325552,
+     85162,
+     0,
+     1399
+    ],
+    "all": [
+     324674,
+     309870,
+     224708,
+     2034
+    ]
+   },
+   "zdd": 72414,
+   "merges": 26917,
+   "shared": 4351,
+   "ordered": false,
+   "list_entries": 170400
+  },
+  "p320:first": {
+   "items": 72,
+   "primary": 72,
+   "options": 1182,
+   "solutions": 2,
+   "variants": {
+    "none": [
+     39046,
+     0,
+     0,
+     0
+    ],
+    "dead": [
+     15108,
+     12772,
+     12772,
+     2313
+    ],
+    "alive": [
+     39038,
+     18,
+     0,
+     1
+    ],
+    "all": [
+     15100,
+     12790,
+     12772,
+     2310
+    ]
+   },
+   "zdd": 19,
+   "merges": 0,
+   "shared": 1,
+   "ordered": true,
+   "list_entries": 24
+  },
+  "p415:first": {
+   "items": 72,
+   "primary": 72,
+   "options": 1618,
+   "solutions": 368,
+   "variants": {
+    "none": [
+     834419,
+     0,
+     0,
+     0
+    ],
+    "dead": [
+     203284,
+     146082,
+     146082,
+     54751
+    ],
+    "alive": [
+     746022,
+     903,
+     0,
+     213
+    ],
+    "all": [
+     198572,
+     146985,
+     146082,
+     51558
+    ]
+   },
+   "zdd": 1145,
+   "merges": 0,
+   "shared": 140,
+   "ordered": true,
+   "list_entries": 4416
+  },
+  "p512:first": {
+   "items": 72,
+   "primary": 72,
+   "options": 1846,
+   "solutions": 1010,
+   "variants": {
+    "none": [
+     3791680,
+     0,
+     0,
+     0
+    ],
+    "dead": [
+     862077,
+     601240,
+     601240,
+     253676
+    ],
+    "alive": [
+     3448710,
+     2827,
+     0,
+     748
+    ],
+    "all": [
+     848526,
+     604067,
+     601240,
+     244409
+    ]
+   },
+   "zdd": 3625,
+   "merges": 0,
+   "shared": 435,
+   "ordered": true,
+   "list_entries": 12120
+  },
+  "p610:first": {
+   "items": 72,
+   "primary": 72,
+   "options": 1960,
+   "solutions": 2339,
+   "variants": {
+    "none": [
+     11892061,
+     0,
+     0,
+     0
+    ],
+    "dead": [
+     3453325,
+     2386920,
+     2386920,
+     1049396
+    ],
+    "alive": [
+     11208004,
+     6812,
+     0,
+     1913
+    ],
+    "all": [
+     3421542,
+     2393732,
+     2386920,
+     1027746
+    ]
+   },
+   "zdd": 8789,
+   "merges": 0,
+   "shared": 1040,
+   "ordered": true,
+   "list_entries": 28068
+  },
+  "q12:first": {
+   "items": 70,
+   "primary": 24,
+   "options": 144,
+   "solutions": 14200,
+   "variants": {
+    "none": [
+     856188,
+     0,
+     0,
+     0
+    ],
+    "dead": [
+     828482,
+     692480,
+     692480,
+     31414
+    ],
+    "alive": [
+     847784,
+     83997,
+     0,
+     3286
+    ],
+    "all": [
+     821298,
+     776477,
+     692480,
+     33954
+    ]
+   },
+   "zdd": 45833,
+   "merges": 52317,
+   "shared": 7323,
+   "ordered": true,
+   "list_entries": 170400
+  }
+ }
+}

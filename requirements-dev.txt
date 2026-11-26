@@ -1,0 +1,5 @@
+-r requirements.txt
+pytest>=8.0
+# nur für die Gegenproben in tests/ (HiGHS)
+numpy>=1.26
+scipy>=1.11
